@@ -1,0 +1,26 @@
+# Database backups
+/db_backups/
+*.sql
+*.sql.zip
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+/doc_render_check/
+*.log
+*.tmp
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Local configuration
+config.local.php
+database.local.php
+
+config_master.php
+db_backups/
+*.sqlx
